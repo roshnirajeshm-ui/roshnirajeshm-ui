@@ -17,7 +17,7 @@ Marketing professional with 5 years of experience in social media, content and c
 
 ## Projects
 - Marketing Channel Performance Dashboard – Excel *(coming soon)*
-- Campaign Analysis with SQL – SQL *(coming soon)*
+- Campaign Analysis with SQL – [The Blue Kite: Why Are Nights Going Unsold?](https://github.com/roshnirajeshm-ui/the-blue-kite-case-study) – SQL, Sheets *(analysis done, ad test planned)*
 - Budget Allocation Capstone – Excel / SQL / Python *(coming soon)*
 
 ## Connect
